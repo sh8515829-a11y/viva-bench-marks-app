@@ -9,6 +9,10 @@ Discover the True Power of Your Device!
 Viva Benchmarks is an all-in-one Android benchmarking, hardware testing, real-time monitoring, and AI-powered analysis application. It brings a wide range of performance testing and diagnostic tools together in one lightweight, fast, and user-friendly app.
 
 Viva Benchmarks یک مجموعه جامع برای بنچمارک، تست سخت‌افزار، مانیتورینگ لحظه‌ای و تحلیل هوشمند گوشی‌های اندرویدی است که ابزارهای متنوعی را در یک برنامه کم‌حجم، سریع و کاربردی گرد هم آورده است.
+download link 
+لینک دانلود:
+«‏‏ویوا بنچمارک» در مایکت:
+https://myket.ir/app/com.amir.viva.bench.marks
 
 ---
 
